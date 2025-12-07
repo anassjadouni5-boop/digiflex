@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Maroc - Digiflex Store</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #111; color: #fff; }
+    header { text-align: center; padding: 20px; }
+    header img { width: 150px; margin-bottom: 10px; }
+    .hero { text-align: center; padding: 20px; }
+    .hero img { max-width: 100%; border-radius: 10px; margin-top: 10px; }
+    .prices { display: flex; justify-content: center; gap: 20px; margin-top: 20px; flex-wrap: wrap; }
+    .card { background: #e50914; padding: 20px; width: 180px; border-radius: 10px; text-align: center; transition: transform 0.3s; }
+    .card:hover { transform: scale(1.05); }
+    .card h3 { margin: 0 0 10px 0; }
+    .card p { font-size: 22px; font-weight: bold; }
+    .cta { text-align: center; margin-top: 30px; }
+    .cta a { background: #25D366; padding: 15px 25px; border-radius: 10px; color: white; font-size: 20px; text-decoration: none; font-weight: bold; transition: background 0.3s; }
+    .cta a:hover { background: #1ebe57; }
+    footer { text-align: center; padding: 20px; margin-top: 40px; color: #aaa; }
+    .gallery { text-align:center; margin-top:40px; }
+    .gallery h2 { margin-bottom:10px; }
+    .gallery-images { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
+    .gallery-images img { border-radius:10px; width:300px; height:180px; object-fit:cover; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo">
+</header>
+
+<div class="hero">
+  <h1>اشتراكات NETFLIX بثمن مناسب</h1>
+  <p>أفضل العروض الخاصة بزبناء المغرب 🇲🇦</p>
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAYGBgYHBgcICAcKCwoLCg8ODAwODxYQERAREBYiFRkVFRkVIh4kHhweJB42KiYmKjY+..." alt="Netflix Offer" />
+</div>
+
+<div class="prices">
+  <div class="card">
+    <h3>3 شهور</h3>
+    <p>99 DH</p>
+  </div>
+  <div class="card">
+    <h3>6 شهور</h3>
+    <p>149 DH</p>
+  </div>
+  <div class="card">
+    <h3>سنة</h3>
+    <p>199 DH</p>
+  </div>
+</div>
+
+<div class="cta">
+  <a href="https://wa.me/212725820772" target="_blank">تواصل عبر واتساب</a>
+</div>
+
+<section class="gallery">
+  <h2>أشهر أعمال NETFLIX</h2>
+  <p>صور تقريبية مستوحاة من ستايل أعمال نتفليكس (يمكنك استبدالها بالصور الأصلية لاحقاً)</p>
+  <div class="gallery-images">
+    <img src="https://placehold.co/300x180?text=Stranger+Things+Style" alt="Stranger Things">
+    <img src="https://placehold.co/300x180?text=Money+Heist+Style" alt="Money Heist">
+    <img src="https://placehold.co/300x180?text=Squid+Game+Style" alt="Squid Game">
+    <img src="https://placehold.co/300x180?text=The+Crown+Style" alt="The Crown">
+    <img src="https://placehold.co/300x180?text=Bridgerton+Style" alt="Bridgerton">
+  </div>
+</section>
+
+<footer>
+  © 2025 Digiflex Store - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
